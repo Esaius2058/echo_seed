@@ -1,6 +1,6 @@
 import json
 import builtins
-from ..ai.playlist_generator import PlaylistGenerator
+from echoseed.agents.playlist_generator import PlaylistGenerator
 from ..ui.cli import PlaylistCLI
 from spotipy import Spotify
 from unittest.mock import MagicMock
