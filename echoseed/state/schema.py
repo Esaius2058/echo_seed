@@ -9,21 +9,14 @@ class TrackMeta(TypedDict):
 
 class FeatureVector(TypedDict):
     track_id: str
-    intro_bpm: float
-    outro_bpm: float
-    intro_energy: float
-    outro_energy: float
-    intro_brightness: float
-    outro_brightness: float
-    intro_danceability: float
-    outro_danceability: float
-    intro_embed: list[float]
-    outro_embed: list[float]
+    bpm: float
 
 
 class EchoSeedState(TypedDict):
-    playlist_id:    str
-    tracks:         list[str]
+    playlist_id: str
+    tracks: list[str]
     track_metadata: dict[str, dict]
-    preview_urls:   dict[str, str]
-    features:       dict[str, FeatureVector]
+    preview_urls: dict[str, str]
+    features: dict[str, FeatureVector]
+    transitions: list[dict]
+    tempo_groups: list[list[str]]

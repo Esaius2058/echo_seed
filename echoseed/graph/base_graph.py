@@ -5,6 +5,7 @@ from echoseed.agents.fetcher import fetcher_node
 from echoseed.agents.scorer import scorer_node
 from echoseed.agents.sequencer import sequencer_node
 
+
 def build_graph():
     builder = StateGraph(EchoSeedState)
 

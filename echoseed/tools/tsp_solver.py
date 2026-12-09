@@ -1,5 +1,6 @@
 from statistics import mean
 
+
 def greedy_tsp(score_matrix: dict[str, dict[str, float]]) -> list[str]:
     """
     Greedy nearest-neighbour TSP solver.
@@ -14,7 +15,7 @@ def greedy_tsp(score_matrix: dict[str, dict[str, float]]) -> list[str]:
         return list(score_matrix.keys())
 
     # Start at the track with the best average outgoing compatibility
-    start   = max(score_matrix, key=lambda t: mean(score_matrix[t].values()))
+    start = max(score_matrix, key=lambda t: mean(score_matrix[t].values()))
     ordered = [start]
     visited = {start}
     current = start

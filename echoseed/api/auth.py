@@ -13,7 +13,7 @@ load_dotenv()
 CLIENT_ID = os.getenv("SPOTIFY_CLIENT_ID")
 CLIENT_SECRET = os.getenv("SPOTIFY_CLIENT_SECRET")
 REDIRECT_URI = os.getenv("SPOTIFY_REDIRECT_URI")
-SCOPE = "playlist-read-private playlist-modify-private playlist-modify-public"
+SCOPE = "playlist-read-private playlist-modify-private playlist-modify-public user-top-read user-read-recently-played"
 TIMEOUT_SECONDS = 60
 
 logger = logging.getLogger("echoseed.auth")
